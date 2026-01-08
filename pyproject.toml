@@ -1,17 +1,11 @@
-[tool.poetry]
+[project]
 name = "packet-check"
 version = "0.1.0"
-description = ""
-authors = ["dusklight00 <r.rahul.developer@gmail.com>"]
+description = "Add your description here"
 readme = "README.md"
-
-[tool.poetry.dependencies]
-python = "^3.11"
-flask = "^3.0.0"
-scapy = "^2.5.0"
-flask-cors = "^4.0.0"
-
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.1.2",
+    "flask-cors>=6.0.2",
+    "scapy>=2.7.0",
+]
